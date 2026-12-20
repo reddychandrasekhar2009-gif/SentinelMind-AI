@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.backups/
+.venv/
+__pycache__/
+*.py[cod]sample_videos/
+*backup*
+app_original.py
+*.mp4
+*.avi
+*.mov
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.streamlit/secrets.toml
